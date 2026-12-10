@@ -5,6 +5,26 @@
     <link>https://github.com/jamdoran/soma-updates</link>
     <language>en</language>
     <item>
+      <title>Soma 1.0 (1002)</title>
+      <pubDate>Thu, 10 Dec 2026 16:38:56 +0000</pubDate>
+      <sparkle:version>1002</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h3>Soma 1.0 (1002)</h3><ul>
+<li>Soma Ring (Mac): hold ⌃⌥R and a ring opens at the pointer, with Today, Inbox, Decks, Notes, New, People, Projects and Cortex around Show Soma in the middle. Aim and let go, or tap the shortcut and click. ← and → step round it.</li>
+<li>Settings › Hotkeys says which Soma shortcut a key already belongs to, with Use It Here to move it over.</li>
+<li>Decks: pinned and recent sets in the sidebar, an All Sets page, one searchable picker for adding a deck to a set, and tags as chips. Drag a deck onto a set, a tag or New Set, and the search shows what each deck matched on.</li>
+<li>Decks: ⌃⌥⇧D brings Soma forward on Decks with the cursor in the search, and Esc takes you back to PowerPoint.</li>
+<li>Teams can sit inside other teams and have a lead. The sidebar shows them as a tree you can fold, a team’s page lists the teams inside it, and you pick a person’s team a level at a time.</li>
+<li>The Hierarchy always follows your teams now, and grows from the top each time it opens. Chart boxes are gone: those with people in them became teams. Add someone with New Person or right-click › Add to Hierarchy, and find who’s missing with the Not on Hierarchy filter.</li>
+<li>iPhone and iPad: notes look and work as they do on the Mac, with the markdown hidden. Tap a checkbox to tick it (ticks now stay ticked), a link to open it, or anywhere else to write. Day Notes cards work the same way.</li>
+<li>Copy as Markdown: select part of a note and choose Edit › Copy as Markdown (⌥⇧⌘C), or right-click it, to paste it into another markdown app with its formatting. On iPhone and iPad it’s next to Copy in the menu over a selection.</li>
+<li>Clicking in a long note after scrolling no longer makes the view jump.</li>
+<li>The falling snow uses almost no CPU now, and pauses while Soma’s window is hidden.</li>
+</ul><p>Soma is still in beta testing. Keep backups on (Settings › Backups).</p>]]></description>
+      <enclosure url="https://github.com/jamdoran/soma-updates/releases/download/b1002/Soma-1002.zip" type="application/octet-stream" sparkle:edSignature="cfCXIj7CJVBmy6JxIOUUzoXOv3IxvcFNS7vLYbNfJsm1DpEo5KcHaULnkSwSbNQakd/Zn8hFd017Yr+mYQ4wAQ==" length="69849788"/>
+    </item>
+    <item>
       <title>Soma 1.0 (900)</title>
       <pubDate>Fri, 27 Nov 2026 11:23:16 +0000</pubDate>
       <sparkle:version>900</sparkle:version>
